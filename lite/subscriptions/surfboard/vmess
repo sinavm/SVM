@@ -11,12 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #1 = vmess, 129.146.77.248, 39495, username = f836c736-87fc-4fde-aabc-00857ecdff3e, ws = true, tls = , vmess-aead = true, ws-path = /cctv13.m3u8, ws-headers = Host:"129.146.77.248", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #30 = vmess, 94.130.237.57, 27154, username = d9d02f3e-c877-4a1f-990e-f2418777f745, ws = true, tls = , vmess-aead = true, ws-path = /Telegram=@AmyraxVPN, ws-headers = Host:"94.130.237.57", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #31 = vmess, 94.130.237.57, 27154, username = d9d02f3e-c877-4a1f-990e-f2418777f745, ws = true, tls = , vmess-aead = true, ws-path = /Telegram=@AmyraxVPN, ws-headers = Host:"94.130.237.57", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #1,SiNAVM | VMESS | #30
-URL-TEST = url-test,SiNAVM | VMESS | #1,SiNAVM | VMESS | #30
-FALLBACK = fallback,SiNAVM | VMESS | #1,SiNAVM | VMESS | #30
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #31
+URL-TEST = url-test,SiNAVM | VMESS | #31
+FALLBACK = fallback,SiNAVM | VMESS | #31
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
