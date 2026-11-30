@@ -11,11 +11,10 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #26 = vmess, 94.130.237.57, 27154, username = d9d02f3e-c877-4a1f-990e-f2418777f745, ws = true, tls = , vmess-aead = true, ws-path = /Telegram=@AmyraxVPN, ws-headers = Host:"94.130.237.57", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #26
-URL-TEST = url-test,SiNAVM | VMESS | #26
-FALLBACK = fallback,SiNAVM | VMESS | #26
+MANUAL = select,URL-TEST,FALLBACK
+URL-TEST = url-test
+FALLBACK = fallback
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
