@@ -11,8 +11,8 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | TROJAN | #1 = trojan, fr.pipewer.com, 8443, password = 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV, udp-delay = true, skip-cert-verify = false, sni = fr.pipewer.com, ws = false
-SiNAVM | TROJAN | #2 = trojan, 77.216.138.73, 2083, password = 7b3109586b86483e3cfbe7acf298df37, udp-delay = true, skip-cert-verify = false, sni = v.bitfabric.cam, ws = false
+SiNAVM | TROJAN | #1 = trojan, v.bitfabric.cam, 2083, password = 7b3109586b86483e3cfbe7acf298df37, udp-delay = true, skip-cert-verify = false, sni = v.bitfabric.cam, ws = false
+SiNAVM | TROJAN | #2 = trojan, 5.222.50.86, 443, password = ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs, udp-delay = true, skip-cert-verify = false, sni = 5.222.50.86, ws = false
 [Proxy Group]
 MANUAL = select,URL-TEST,FALLBACK,SiNAVM | TROJAN | #1,SiNAVM | TROJAN | #2
 URL-TEST = url-test,SiNAVM | TROJAN | #1,SiNAVM | TROJAN | #2
