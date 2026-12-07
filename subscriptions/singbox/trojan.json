@@ -89,7 +89,8 @@
             "outbounds": [
                 "@SiNAVM",
                 "@SiNAVM-1",
-                "@SiNAVM-2"
+                "@SiNAVM-2",
+                "@SiNAVM-3"
             ]
         },
         {
@@ -97,11 +98,32 @@
             "tag": "@SiNAVM",
             "outbounds": [
                 "@SiNAVM-1",
-                "@SiNAVM-2"
+                "@SiNAVM-2",
+                "@SiNAVM-3"
             ],
             "url": "http:\/\/www.gstatic.com\/generate_204",
             "interval": "3m0s",
             "tolerance": 1
+        },
+        {
+            "type": "trojan",
+            "server": "fr.pipewer.com",
+            "server_port": 8443,
+            "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
+            "tls": {
+                "enabled": true,
+                "server_name": "fr.pipewer.com",
+                "insecure": false,
+                "alpn": [
+                    "http\/1.1"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-1"
         },
         {
             "type": "trojan",
@@ -122,28 +144,27 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-1"
+            "tag": "@SiNAVM-2"
         },
         {
             "type": "trojan",
-            "server": "v.bitfabric.cam",
-            "server_port": 2083,
-            "password": "7b3109586b86483e3cfbe7acf298df37",
+            "server": "159.194.246.98",
+            "server_port": 2097,
+            "password": "5GLNLmNZFM",
             "tls": {
                 "enabled": true,
-                "server_name": "v.bitfabric.cam",
-                "insecure": false,
+                "server_name": "159.194.246.98",
+                "insecure": true,
                 "alpn": [
-                    "h2",
-                    "http\/1.1"
+                    "h2"
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "ios"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-2"
+            "tag": "@SiNAVM-3"
         },
         {
             "type": "direct",
