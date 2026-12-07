@@ -102,20 +102,28 @@
         },
         {
             "type": "trojan",
-            "server": "fr.pipewer.com",
-            "server_port": 8443,
-            "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
+            "server": "5.222.50.86",
+            "server_port": 443,
+            "password": "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs",
             "tls": {
                 "enabled": true,
-                "server_name": "fr.pipewer.com",
+                "server_name": "5.222.50.86",
                 "insecure": false,
                 "alpn": [
                     "http\/1.1"
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/connect\/c793b4d749868ce5ebc23da06570f20e",
+                "headers": {
+                    "Host": "5.222.50.86"
+                },
+                "max_early_data": 0
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-1"

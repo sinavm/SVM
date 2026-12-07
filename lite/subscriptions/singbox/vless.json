@@ -182,28 +182,7 @@
                 "@SiNAVM-93",
                 "@SiNAVM-94",
                 "@SiNAVM-95",
-                "@SiNAVM-96",
-                "@SiNAVM-97",
-                "@SiNAVM-98",
-                "@SiNAVM-99",
-                "@SiNAVM-100",
-                "@SiNAVM-101",
-                "@SiNAVM-102",
-                "@SiNAVM-103",
-                "@SiNAVM-104",
-                "@SiNAVM-105",
-                "@SiNAVM-106",
-                "@SiNAVM-107",
-                "@SiNAVM-108",
-                "@SiNAVM-109",
-                "@SiNAVM-110",
-                "@SiNAVM-111",
-                "@SiNAVM-112",
-                "@SiNAVM-113",
-                "@SiNAVM-114",
-                "@SiNAVM-115",
-                "@SiNAVM-116",
-                "@SiNAVM-117"
+                "@SiNAVM-96"
             ]
         },
         {
@@ -305,28 +284,7 @@
                 "@SiNAVM-93",
                 "@SiNAVM-94",
                 "@SiNAVM-95",
-                "@SiNAVM-96",
-                "@SiNAVM-97",
-                "@SiNAVM-98",
-                "@SiNAVM-99",
-                "@SiNAVM-100",
-                "@SiNAVM-101",
-                "@SiNAVM-102",
-                "@SiNAVM-103",
-                "@SiNAVM-104",
-                "@SiNAVM-105",
-                "@SiNAVM-106",
-                "@SiNAVM-107",
-                "@SiNAVM-108",
-                "@SiNAVM-109",
-                "@SiNAVM-110",
-                "@SiNAVM-111",
-                "@SiNAVM-112",
-                "@SiNAVM-113",
-                "@SiNAVM-114",
-                "@SiNAVM-115",
-                "@SiNAVM-116",
-                "@SiNAVM-117"
+                "@SiNAVM-96"
             ],
             "url": "http:\/\/www.gstatic.com\/generate_204",
             "interval": "3m0s",
@@ -361,7 +319,34 @@
         },
         {
             "type": "vless",
-            "server": "169.40.42.163",
+            "server": "172.234.156.119",
+            "server_port": 58737,
+            "uuid": "6bb9621d-3888-43df-b56f-63aa286e148f",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+                    "short_id": "1f2519bb96e5589c"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-2"
+        },
+        {
+            "type": "vless",
+            "server": "169.40.42.89",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -384,40 +369,11 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-2"
-        },
-        {
-            "type": "vless",
-            "server": "104.20.0.89",
-            "server_port": 2053,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-3"
         },
         {
             "type": "vless",
-            "server": "45.144.112.55",
+            "server": "169.40.42.74",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -444,7 +400,7 @@
         },
         {
             "type": "vless",
-            "server": "169.40.42.35",
+            "server": "169.40.42.89",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -471,13 +427,14 @@
         },
         {
             "type": "vless",
-            "server": "104.20.0.89",
-            "server_port": 2053,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+            "server": "45.144.112.55",
+            "server_port": 443,
+            "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
+                "server_name": "yahoo.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -485,22 +442,19 @@
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
                 },
-                "max_early_data": 0
+                "reality": {
+                    "enabled": true,
+                    "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+                    "short_id": "c39cc7310a"
+                }
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-6"
         },
         {
             "type": "vless",
-            "server": "169.40.42.74",
+            "server": "169.40.42.35",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -527,7 +481,7 @@
         },
         {
             "type": "vless",
-            "server": "169.40.42.89",
+            "server": "169.40.42.163",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -554,7 +508,7 @@
         },
         {
             "type": "vless",
-            "server": "169.40.42.90",
+            "server": "169.40.42.231",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -581,36 +535,7 @@
         },
         {
             "type": "vless",
-            "server": "188.114.98.0",
-            "server_port": 443,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-10"
-        },
-        {
-            "type": "vless",
-            "server": "169.40.42.89",
+            "server": "169.40.42.74",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -633,11 +558,38 @@
                 }
             },
             "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-10"
+        },
+        {
+            "type": "vless",
+            "server": "159.89.87.21",
+            "server_port": 28190,
+            "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "aws.amazon.com",
+                "insecure": false,
+                "alpn": [
+                    "networld_vpn-channel"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+                    "short_id": ""
+                }
+            },
+            "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-11"
         },
         {
             "type": "vless",
-            "server": "169.40.42.74",
+            "server": "169.40.42.90",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
@@ -664,14 +616,14 @@
         },
         {
             "type": "vless",
-            "server": "169.40.42.231",
-            "server_port": 443,
-            "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+            "server": "149.40.57.135",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "yahoo.com",
+                "server_name": "cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -682,99 +634,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-                    "short_id": "c39cc7310a"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-13"
-        },
-        {
-            "type": "vless",
-            "server": "185.95.231.156",
-            "server_port": 443,
-            "uuid": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.apple.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
-                    "short_id": "a3a578ab"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-14"
-        },
-        {
-            "type": "vless",
-            "server": "188.114.98.0",
-            "server_port": 443,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
-                "insecure": false,
-                "alpn": [
-                    "http\/1.1"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
-                },
-                "max_early_data": 2560,
-                "early_data_header_name": "Sec-WebSocket-Protocol"
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-15"
-        },
-        {
-            "type": "vless",
-            "server": "104.20.0.89",
-            "server_port": 2053,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
-                },
-                "max_early_data": 2560,
-                "early_data_header_name": "Sec-WebSocket-Protocol"
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-16"
         },
         {
             "type": "vless",
@@ -797,6 +662,87 @@
                     "enabled": true,
                     "public_key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU",
                     "short_id": "d9706edfd06bbdd1"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-14"
+        },
+        {
+            "type": "vless",
+            "server": "38.121.43.102",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-15"
+        },
+        {
+            "type": "vless",
+            "server": "38.83.114.83",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-16"
+        },
+        {
+            "type": "vless",
+            "server": "154.40.137.87",
+            "server_port": 443,
+            "uuid": "48b0e993-c3a4-4f7e-a771-36c64095fb0e",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.apple.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "safari"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng",
+                    "short_id": "93923204863bd5bd"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -858,14 +804,14 @@
         },
         {
             "type": "vless",
-            "server": "149.40.57.135",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "15.204.97.219",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "fuck.rkn",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -876,8 +822,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -885,14 +831,14 @@
         },
         {
             "type": "vless",
-            "server": "2.24.124.64",
-            "server_port": 443,
-            "uuid": "719b9354-45e2-4718-8709-d965b64554db",
+            "server": "15.204.97.219",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "fuck.rkn",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -903,8 +849,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls",
-                    "short_id": "9f1fc5a631ef3126"
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -926,7 +872,7 @@
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
@@ -939,13 +885,41 @@
         },
         {
             "type": "vless",
-            "server": "172.235.32.253",
-            "server_port": 443,
-            "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
+            "server": "15.204.97.219",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "itunes.apple.com",
+                "server_name": "fuck.rkn",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": ""
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-23"
+        },
+        {
+            "type": "vless",
+            "server": "15.204.97.216",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fuck.rkn",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -956,20 +930,41 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA",
-                    "short_id": "ac184496"
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-24"
+        },
+        {
+            "type": "vless",
+            "server": "content.plumstatic.com",
+            "server_port": 443,
+            "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "content.plumstatic.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
                 }
             },
             "transport": {
                 "type": "ws",
                 "path": "\/ws",
                 "headers": {
-                    "Host": "itunes.apple.com"
+                    "Host": "content.plumstatic.com"
                 },
                 "max_early_data": 0
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-23"
+            "tag": "@SiNAVM-25"
         },
         {
             "type": "vless",
@@ -993,63 +988,6 @@
                     "enabled": true,
                     "public_key": "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o",
                     "short_id": "99d2b87fbd"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-24"
-        },
-        {
-            "type": "vless",
-            "server": "104.20.0.89",
-            "server_port": 2053,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
-                },
-                "max_early_data": 2048,
-                "early_data_header_name": "Sec-WebSocket-Protocol"
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-25"
-        },
-        {
-            "type": "vless",
-            "server": "192.255.149.219",
-            "server_port": 443,
-            "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
-                    "short_id": "96c3071ad2ae0e73"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1084,7 +1022,7 @@
         },
         {
             "type": "vless",
-            "server": "15.204.97.219",
+            "server": "51.158.206.34",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
@@ -1111,7 +1049,7 @@
         },
         {
             "type": "vless",
-            "server": "15.204.97.219",
+            "server": "51.158.206.26",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
@@ -1130,7 +1068,7 @@
                 "reality": {
                     "enabled": true,
                     "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": ""
+                    "short_id": "01"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1138,73 +1076,42 @@
         },
         {
             "type": "vless",
-            "server": "104.20.0.89",
-            "server_port": 2053,
-            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+            "server": "free-amsterdam-node-1.cloudwidecdn.com",
+            "server_port": 443,
+            "uuid": "44ae52b9-76fc-444d-8e43-186b4384b80a",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "farsnewsir.pages.dev",
+                "server_name": "www.apple.com",
                 "insecure": false,
                 "alpn": [
-                    "h3"
+                    "h2",
+                    "http\/1.1"
                 ],
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-                "headers": {
-                    "Host": "farsnewsir.pages.dev"
                 },
-                "max_early_data": 2048,
-                "early_data_header_name": "Sec-WebSocket-Protocol"
+                "reality": {
+                    "enabled": true,
+                    "public_key": "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU",
+                    "short_id": "1d86d17709852910"
+                }
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-30"
         },
         {
             "type": "vless",
-            "server": "content.plumstatic.com",
+            "server": "192.255.149.219",
             "server_port": 443,
-            "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "content.plumstatic.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/ws",
-                "headers": {
-                    "Host": "content.plumstatic.com"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-31"
-        },
-        {
-            "type": "vless",
-            "server": "216.167.97.183",
-            "server_port": 40410,
-            "uuid": "0ef50eb6-5115-4809-8092-ae42e254aa83",
+            "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "explore.amd.com",
+                "server_name": "www.cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1215,8 +1122,35 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw",
-                    "short_id": "d24288ca"
+                    "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
+                    "short_id": "96c3071ad2ae0e73"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-31"
+        },
+        {
+            "type": "vless",
+            "server": "51.158.206.26",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fuck.rkn",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1224,7 +1158,7 @@
         },
         {
             "type": "vless",
-            "server": "15.204.97.219",
+            "server": "62.210.91.2",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
@@ -1251,26 +1185,26 @@
         },
         {
             "type": "vless",
-            "server": "195.211.98.43",
-            "server_port": 443,
-            "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+            "server": "62.210.91.10",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "fuck.rkn",
                 "insecure": false,
                 "alpn": [
                     "h3"
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-                    "short_id": "9c56fddf237e8eaf"
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1278,14 +1212,14 @@
         },
         {
             "type": "vless",
-            "server": "51.158.206.34",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "server": "82.39.171.12",
+            "server_port": 443,
+            "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "fuck.rkn",
+                "server_name": "yahoo.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1296,8 +1230,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
+                    "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+                    "short_id": "c39cc7310a"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1305,14 +1239,14 @@
         },
         {
             "type": "vless",
-            "server": "51.158.206.34",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "server": "5.39.223.19",
+            "server_port": 443,
+            "uuid": "390117f1-8962-4d27-a904-a6cbfbb4b81d",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "fuck.rkn",
+                "server_name": "dl.google.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1323,8 +1257,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
+                    "public_key": "BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0",
+                    "short_id": "2f"
                 }
             },
             "domain_resolver": "dns_direct",
@@ -1332,14 +1266,13 @@
         },
         {
             "type": "vless",
-            "server": "51.158.206.26",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "server": "data.plumstatic.com",
+            "server_port": 443,
+            "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
             "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "fuck.rkn",
+                "server_name": "data.plumstatic.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1347,12 +1280,15 @@
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
                 }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/ws",
+                "headers": {
+                    "Host": "data.plumstatic.com"
+                },
+                "max_early_data": 0
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-37"
@@ -1386,7 +1322,7 @@
         },
         {
             "type": "vless",
-            "server": "51.158.206.26",
+            "server": "51.158.206.34",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
             "packet_encoding": "xudp",
@@ -1413,6 +1349,33 @@
         },
         {
             "type": "vless",
+            "server": "152.53.182.222",
+            "server_port": 8443,
+            "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.github.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
+                    "short_id": "10e6b484e4ec"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-40"
+        },
+        {
+            "type": "vless",
             "server": "87.199.205.28",
             "server_port": 443,
             "uuid": "501a2da5-cb22-4a3f-915e-e3b821d1d62d",
@@ -1436,97 +1399,7 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-40"
-        },
-        {
-            "type": "vless",
-            "server": "62.210.91.2",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "fuck.rkn",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
-                }
-            },
-            "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-41"
-        },
-        {
-            "type": "vless",
-            "server": "62.210.91.10",
-            "server_port": 23576,
-            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "fuck.rkn",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-                    "short_id": "01"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-42"
-        },
-        {
-            "type": "vless",
-            "server": "144.31.125.60",
-            "server_port": 443,
-            "uuid": "9015f0bc-2053-4ca1-9b9b-a018b97b32d2",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.intel.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8",
-                    "short_id": "85c86a9863"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-43"
-        },
-        {
-            "type": "vless",
-            "server": "159.195.207.238",
-            "server_port": 49313,
-            "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
-            "packet_encoding": "xudp",
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-44"
         },
         {
             "type": "vless",
@@ -1553,226 +1426,18 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-45"
+            "tag": "@SiNAVM-42"
         },
         {
             "type": "vless",
-            "server": "SC-TheNetherlands2.09vpn.com",
-            "server_port": 80,
-            "uuid": "e73df646-1f62-41bf-8c50-653497d603d0",
-            "packet_encoding": "xudp",
-            "transport": {
-                "type": "ws",
-                "path": "\/vless\/",
-                "headers": {
-                    "Host": "SC-TheNetherlands2.09vpn.com"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-46"
-        },
-        {
-            "type": "vless",
-            "server": "5.39.223.19",
+            "server": "185.134.203.106",
             "server_port": 443,
-            "uuid": "390117f1-8962-4d27-a904-a6cbfbb4b81d",
+            "uuid": "11fbe374-35e9-45f7-8402-01a7b6842768",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "dl.google.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0",
-                    "short_id": "2f"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-47"
-        },
-        {
-            "type": "vless",
-            "server": "152.53.182.222",
-            "server_port": 8443,
-            "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.github.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
-                    "short_id": "10e6b484e4ec"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-48"
-        },
-        {
-            "type": "vless",
-            "server": "data.plumstatic.com",
-            "server_port": 443,
-            "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "data.plumstatic.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/ws",
-                "headers": {
-                    "Host": "data.plumstatic.com"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-49"
-        },
-        {
-            "type": "vless",
-            "server": "138.124.125.193",
-            "server_port": 10444,
-            "uuid": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "ads.x5.ru",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-                    "short_id": "8debcf36f1cc69ff"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-50"
-        },
-        {
-            "type": "vless",
-            "server": "free-amsterdam-node-1.cloudwidecdn.com",
-            "server_port": 443,
-            "uuid": "44ae52b9-76fc-444d-8e43-186b4384b80a",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.apple.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU",
-                    "short_id": "1d86d17709852910"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-51"
-        },
-        {
-            "type": "vless",
-            "server": "140.238.55.215",
-            "server_port": 46935,
-            "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "yahoo.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-                    "short_id": "e582410c5e3ccd68"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-52"
-        },
-        {
-            "type": "vless",
-            "server": "144.31.130.140",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "ae1.nfnpx.online",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
-                    "short_id": "eda3fdbedf69a6a3"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-53"
-        },
-        {
-            "type": "vless",
-            "server": "vde.b.qaz.it.com",
-            "server_port": 9543,
-            "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "storage.yandexcloud.net",
+                "server_name": "1.3.3.7",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1783,23 +1448,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-                    "short_id": "123abcdf"
+                    "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+                    "short_id": "db04ce8bdb8900f1"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-54"
+            "tag": "@SiNAVM-43"
         },
         {
             "type": "vless",
-            "server": "89.124.99.206",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "server": "186.190.215.47",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "nl3.nfnpx.online",
+                "server_name": "cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1810,54 +1475,18 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-                    "short_id": "76fcb5564b425e62"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-55"
+            "tag": "@SiNAVM-44"
         },
         {
             "type": "vless",
-            "server": "159.195.207.238",
-            "server_port": 49313,
-            "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
-            "packet_encoding": "xudp",
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-56"
-        },
-        {
-            "type": "vless",
-            "server": "45.90.59.15",
-            "server_port": 443,
-            "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-                    "short_id": "19253fae84102271"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-57"
-        },
-        {
-            "type": "vless",
-            "server": "212.227.235.66",
+            "server": "208.69.78.217",
             "server_port": 2053,
-            "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
+            "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
@@ -1872,23 +1501,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
-                    "short_id": "385366c80310403d"
+                    "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+                    "short_id": "e5bf7369f94cab43"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-58"
+            "tag": "@SiNAVM-45"
         },
         {
             "type": "vless",
-            "server": "77.83.247.149",
+            "server": "185.134.203.106",
             "server_port": 443,
-            "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+            "uuid": "11fbe374-35e9-45f7-8402-01a7b6842768",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "1.3.3.7",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -1899,119 +1528,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-                    "short_id": "1b430b2d"
+                    "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+                    "short_id": "db04ce8bdb8900f1"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-59"
-        },
-        {
-            "type": "vless",
-            "server": "45.90.59.15",
-            "server_port": 443,
-            "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-                    "short_id": "19253fae84102271"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-60"
-        },
-        {
-            "type": "vless",
-            "server": "57.131.38.163",
-            "server_port": 2053,
-            "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
-                    "short_id": "26add55edd7d1e11"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-61"
-        },
-        {
-            "type": "vless",
-            "server": "212.17.225.65",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "ger10.starmy.store",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw",
-                    "short_id": "7a0120ca0e48b68d"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-62"
-        },
-        {
-            "type": "vless",
-            "server": "144.31.242.217",
-            "server_port": 3443,
-            "uuid": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "dan.appict.vip",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg",
-                    "short_id": "419f18419de495ed"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-63"
+            "tag": "@SiNAVM-46"
         },
         {
             "type": "vless",
@@ -2038,44 +1560,18 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-64"
+            "tag": "@SiNAVM-47"
         },
         {
             "type": "vless",
-            "server": "193.3.189.14",
-            "server_port": 443,
-            "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "ea3933t.fi1.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
-                    "short_id": "8bb8b79f1b956c75"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-65"
-        },
-        {
-            "type": "vless",
-            "server": "lt.glassgrove.cloud",
-            "server_port": 443,
-            "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+            "server": "62.93.166.155",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "lt.glassgrove.cloud",
+                "server_name": "cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2086,76 +1582,50 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ",
-                    "short_id": "a1ab5a56bcca15"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-66"
+            "tag": "@SiNAVM-48"
         },
         {
             "type": "vless",
-            "server": "ee-tcp.h1.vpnprime.ru",
-            "server_port": 443,
-            "uuid": "63752397-93b6-4508-960e-d02af372e220",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "4d4f0et.ee5.safetunn.shop",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-                    "short_id": "e8295d03424ff37a"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-67"
-        },
-        {
-            "type": "vless",
-            "server": "46.28.71.247",
-            "server_port": 443,
-            "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+            "server": "62.93.166.168",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-                    "short_id": "0dfc23fe80778c00"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-68"
+            "tag": "@SiNAVM-49"
         },
         {
             "type": "vless",
-            "server": "185.181.61.35",
-            "server_port": 8443,
+            "server": "144.31.130.140",
+            "server_port": 443,
             "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "no1.nfnpx.online",
+                "server_name": "ae1.nfnpx.online",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2166,12 +1636,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
-                    "short_id": "80658c8c412c90a1"
+                    "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
+                    "short_id": "eda3fdbedf69a6a3"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-69"
+            "tag": "@SiNAVM-50"
         },
         {
             "type": "vless",
@@ -2198,7 +1668,61 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-70"
+            "tag": "@SiNAVM-51"
+        },
+        {
+            "type": "vless",
+            "server": "89.124.99.206",
+            "server_port": 443,
+            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "nl3.nfnpx.online",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+                    "short_id": "76fcb5564b425e62"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-52"
+        },
+        {
+            "type": "vless",
+            "server": "212.17.225.65",
+            "server_port": 443,
+            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "ger10.starmy.store",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw",
+                    "short_id": "7a0120ca0e48b68d"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-53"
         },
         {
             "type": "vless",
@@ -2225,18 +1749,18 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-71"
+            "tag": "@SiNAVM-54"
         },
         {
             "type": "vless",
-            "server": "82.118.16.187",
-            "server_port": 443,
-            "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
+            "server": "138.124.125.193",
+            "server_port": 10444,
+            "uuid": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "ads.x5.ru",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2247,49 +1771,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-                    "short_id": "cd6065902eea7a02"
+                    "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+                    "short_id": "8debcf36f1cc69ff"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-72"
+            "tag": "@SiNAVM-55"
         },
         {
             "type": "vless",
-            "server": "ee-tcp.h1.vpnprime.ru",
+            "server": "195.123.226.21",
             "server_port": 443,
-            "uuid": "63752397-93b6-4508-960e-d02af372e220",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "4d4f0et.ee5.safetunn.shop",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-                    "short_id": "e8295d03424ff37a"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-73"
-        },
-        {
-            "type": "vless",
-            "server": "145.223.68.58",
-            "server_port": 443,
-            "uuid": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
+            "uuid": "6589c320-db68-43cd-a273-b46299bab355",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "gateway.icloud.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2300,120 +1798,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
-                    "short_id": "a44ff7d2e80213c2"
+                    "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+                    "short_id": "77bb0d07bddbc832"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-74"
-        },
-        {
-            "type": "vless",
-            "server": "fr3.starmy.store",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "fr3.starmy.store",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
-                    "short_id": "ee91aef543760cea"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-75"
-        },
-        {
-            "type": "vless",
-            "server": "45.86.61.133",
-            "server_port": 443,
-            "uuid": "e2f3ddd0-10f1-421f-b684-4c943986da65",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "deepl.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs",
-                    "short_id": "15affa0af66dfc79"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-76"
-        },
-        {
-            "type": "vless",
-            "server": "91.217.206.61",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "no2.starmy.store",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM",
-                    "short_id": "e956f10dc81ca4e0"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-77"
-        },
-        {
-            "type": "vless",
-            "server": "46.28.67.55",
-            "server_port": 443,
-            "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
-                    "short_id": "d06d78e974491b6e"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-78"
+            "tag": "@SiNAVM-56"
         },
         {
             "type": "vless",
@@ -2440,17 +1830,18 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-79"
+            "tag": "@SiNAVM-57"
         },
         {
             "type": "vless",
-            "server": "153.52.85.198",
+            "server": "77.83.247.149",
             "server_port": 443,
-            "uuid": "26843758-24de-4f76-b5d0-624038e353c4",
+            "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "15d7fft.nl11.h1clayd.click",
+                "server_name": "www.cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2461,77 +1852,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4",
-                    "short_id": "c71118d9399fb8c2"
+                    "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+                    "short_id": "1b430b2d"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-80"
+            "tag": "@SiNAVM-58"
         },
         {
             "type": "vless",
-            "server": "149.88.106.72",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-81"
-        },
-        {
-            "type": "vless",
-            "server": "149.88.106.72",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-82"
-        },
-        {
-            "type": "vless",
-            "server": "163.128.98.104",
+            "server": "91.217.206.61",
             "server_port": 443,
-            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.apple.com",
+                "server_name": "no2.starmy.store",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2542,23 +1879,22 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
-                    "short_id": "147ee475565ba91c"
+                    "public_key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM",
+                    "short_id": "e956f10dc81ca4e0"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-83"
+            "tag": "@SiNAVM-59"
         },
         {
             "type": "vless",
-            "server": "163.128.98.104",
+            "server": "164.5.225.125",
             "server_port": 443,
-            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+            "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
             "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.apple.com",
+                "server_name": "55661dt.nl9.hopnode.icu",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2569,23 +1905,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
-                    "short_id": "147ee475565ba91c"
+                    "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+                    "short_id": "e1fe01eaac657173"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-84"
+            "tag": "@SiNAVM-60"
         },
         {
             "type": "vless",
-            "server": "45.32.126.249",
-            "server_port": 443,
-            "uuid": "96288035-2526-4bc6-83f2-efbe3814d6c3",
+            "server": "185.181.61.35",
+            "server_port": 8443,
+            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.microsoft.com",
+                "server_name": "no1.nfnpx.online",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2596,23 +1932,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk",
-                    "short_id": "aac3e885ab704d81"
+                    "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
+                    "short_id": "80658c8c412c90a1"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-85"
+            "tag": "@SiNAVM-61"
         },
         {
             "type": "vless",
-            "server": "163.128.98.104",
+            "server": "152.70.58.201",
             "server_port": 443,
-            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+            "uuid": "8892e34a-339b-4526-b88d-cf68c516231c",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.apple.com",
+                "server_name": "www.nvidia.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2623,12 +1959,66 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
-                    "short_id": "147ee475565ba91c"
+                    "public_key": "Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28",
+                    "short_id": "52c723e0fad49689"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-86"
+            "tag": "@SiNAVM-62"
+        },
+        {
+            "type": "vless",
+            "server": "46.28.67.55",
+            "server_port": 443,
+            "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+                    "short_id": "d06d78e974491b6e"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-63"
+        },
+        {
+            "type": "vless",
+            "server": "45.90.59.15",
+            "server_port": 443,
+            "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
+                    "short_id": "19253fae84102271"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-64"
         },
         {
             "type": "vless",
@@ -2654,13 +2044,47 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-87"
+            "tag": "@SiNAVM-65"
         },
         {
             "type": "vless",
-            "server": "47.251.108.158",
+            "server": "139.162.91.182",
             "server_port": 443,
-            "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+            "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "itunes.apple.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
+                    "short_id": "db1a5f5e"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/ws",
+                "headers": {
+                    "Host": "itunes.apple.com"
+                },
+                "max_early_data": 0
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-66"
+        },
+        {
+            "type": "vless",
+            "server": "150.251.113.34",
+            "server_port": 443,
+            "uuid": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
@@ -2676,22 +2100,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-                    "short_id": "896f52ba2cfca903"
+                    "public_key": "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8",
+                    "short_id": "150a627d15154cf2"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-88"
+            "tag": "@SiNAVM-67"
         },
         {
             "type": "vless",
-            "server": "178.212.35.198",
+            "server": "130.12.242.106",
             "server_port": 443,
-            "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+            "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "deepl.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2702,39 +2127,68 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-                    "short_id": "6bdc8320"
+                    "public_key": "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8",
+                    "short_id": "15affa0af66dfc79"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-89"
+            "tag": "@SiNAVM-68"
         },
         {
             "type": "vless",
-            "server": "47.251.108.158",
+            "server": "87.199.205.28",
             "server_port": 443,
-            "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+            "uuid": "501a2da5-cb22-4a3f-915e-e3b821d1d62d",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "vkvd754.okcdn.ru",
                 "insecure": false,
                 "alpn": [
                     "h3"
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "qq"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-                    "short_id": "896f52ba2cfca903"
+                    "public_key": "W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw",
+                    "short_id": "ef1d3554c652a436"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-90"
+            "tag": "@SiNAVM-69"
+        },
+        {
+            "type": "vless",
+            "server": "185.200.66.193",
+            "server_port": 443,
+            "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "jp3.yohototo.top",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/tyxyws",
+                "headers": {
+                    "Host": "jp3.yohototo.top"
+                },
+                "max_early_data": 0
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-70"
         },
         {
             "type": "vless",
@@ -2761,18 +2215,18 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-91"
+            "tag": "@SiNAVM-71"
         },
         {
             "type": "vless",
-            "server": "47.251.25.74",
-            "server_port": 443,
-            "uuid": "18805ff3-b420-45de-af18-93be14024ae8",
+            "server": "149.88.106.72",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.amazon.com",
+                "server_name": "cloudflare.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2783,18 +2237,18 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8",
-                    "short_id": ""
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-92"
+            "tag": "@SiNAVM-72"
         },
         {
             "type": "vless",
-            "server": "156.226.168.221",
-            "server_port": 35193,
-            "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
+            "server": "163.128.98.104",
+            "server_port": 443,
+            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
@@ -2810,12 +2264,122 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
-                    "short_id": "e8daed2d"
+                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+                    "short_id": "147ee475565ba91c"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-93"
+            "tag": "@SiNAVM-73"
+        },
+        {
+            "type": "vless",
+            "server": "163.128.98.104",
+            "server_port": 443,
+            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.apple.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+                    "short_id": "147ee475565ba91c"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-74"
+        },
+        {
+            "type": "vless",
+            "server": "163.128.98.104",
+            "server_port": 443,
+            "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.apple.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+                    "short_id": "147ee475565ba91c"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-75"
+        },
+        {
+            "type": "vless",
+            "server": "2.24.124.64",
+            "server_port": 443,
+            "uuid": "719b9354-45e2-4718-8709-d965b64554db",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls",
+                    "short_id": "9f1fc5a631ef3126"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-76"
+        },
+        {
+            "type": "vless",
+            "server": "62.106.75.37",
+            "server_port": 443,
+            "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "jp3.yohototo.top",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/tyxyws",
+                "headers": {
+                    "Host": "jp3.yohototo.top"
+                },
+                "max_early_data": 0
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-77"
         },
         {
             "type": "vless",
@@ -2842,91 +2406,46 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-94"
+            "tag": "@SiNAVM-78"
         },
         {
             "type": "vless",
-            "server": "95.174.68.188",
-            "server_port": 14430,
-            "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-            "packet_encoding": "xudp",
-            "transport": {
-                "type": "ws",
-                "path": "\/vless",
-                "headers": {
-                    "Host": "95.174.68.188"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-95"
-        },
-        {
-            "type": "vless",
-            "server": "172.64.152.19",
+            "server": "95.129.236.20",
             "server_port": 443,
-            "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+            "uuid": "65c57469-3f72-4829-af59-620c7f928066",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "jp3.yohototo.top",
+                "server_name": "latencylab.site",
                 "insecure": false,
                 "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "\/tyxyws",
-                "headers": {
-                    "Host": "jp3.yohototo.top"
-                },
-                "max_early_data": 0
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-96"
-        },
-        {
-            "type": "vless",
-            "server": "13.143.137.15",
-            "server_port": 31001,
-            "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
-            "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
-                "insecure": false,
-                "alpn": [
-                    "h3"
+                    "http\/1.1"
                 ],
                 "utls": {
                     "enabled": true,
                     "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc",
-                    "short_id": "5bc6cbb663c9561d"
                 }
             },
+            "transport": {
+                "type": "ws",
+                "path": "\/shop\/reviews\/track?v=2",
+                "headers": {
+                    "Host": "latencylab.site"
+                },
+                "max_early_data": 0
+            },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-97"
+            "tag": "@SiNAVM-79"
         },
         {
             "type": "vless",
-            "server": "147.45.61.144",
+            "server": "196.242.3.9",
             "server_port": 443,
-            "uuid": "04812b68-47ad-48ee-b96d-ab9127679634",
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
             "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "s2.frenchymyrsep.click",
+                "server_name": "c12d96t.es7.h1clayd.click",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2937,23 +2456,50 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs",
-                    "short_id": "b725584749527b07"
+                    "public_key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+                    "short_id": "81aa48dc17a132ee"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-98"
+            "tag": "@SiNAVM-80"
         },
         {
             "type": "vless",
-            "server": "148.135.86.162",
-            "server_port": 10000,
-            "uuid": "327b1113-049e-4256-8d72-8815643dbb65",
+            "server": "149.88.106.72",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "packet_encoding": "xudp",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "addons.mozilla.org",
+                "server_name": "cloudflare.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-81"
+        },
+        {
+            "type": "vless",
+            "server": "fr3.starmy.store",
+            "server_port": 443,
+            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fr3.starmy.store",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -2964,12 +2510,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
-                    "short_id": "a1b2c3d4"
+                    "public_key": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
+                    "short_id": "ee91aef543760cea"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-99"
+            "tag": "@SiNAVM-82"
         },
         {
             "type": "vless",
@@ -2998,18 +2544,17 @@
                 "max_early_data": 0
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-100"
+            "tag": "@SiNAVM-83"
         },
         {
             "type": "vless",
-            "server": "194.87.138.206",
+            "server": "196.242.3.9",
             "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
             "packet_encoding": "xudp",
-            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "kz4.nfnpx.online",
+                "server_name": "c12d96t.es7.h1clayd.click",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3020,19 +2565,49 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418",
-                    "short_id": "c47eebaddf019503"
+                    "public_key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+                    "short_id": "81aa48dc17a132ee"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-101"
+            "tag": "@SiNAVM-84"
         },
         {
             "type": "vless",
-            "server": "510.150333.xyz",
-            "server_port": 21002,
-            "uuid": "67952583-8572-42e1-943d-0602794f885b",
+            "server": "static.plumstatic.com",
+            "server_port": 443,
+            "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
             "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "static.plumstatic.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "\/ws",
+                "headers": {
+                    "Host": "static.plumstatic.com"
+                },
+                "max_early_data": 0
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-85"
+        },
+        {
+            "type": "vless",
+            "server": "47.251.108.158",
+            "server_port": 443,
+            "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
                 "server_name": "www.cloudflare.com",
@@ -3042,26 +2617,44 @@
                 ],
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "qq"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-                    "short_id": "d9a6b52e98121db2"
+                    "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+                    "short_id": "896f52ba2cfca903"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-102"
+            "tag": "@SiNAVM-86"
         },
         {
             "type": "vless",
-            "server": "162.35.101.177",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "server": "95.174.68.188",
+            "server_port": 14430,
+            "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
             "packet_encoding": "xudp",
+            "transport": {
+                "type": "ws",
+                "path": "\/vless",
+                "headers": {
+                    "Host": "95.174.68.188"
+                },
+                "max_early_data": 0
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-87"
+        },
+        {
+            "type": "vless",
+            "server": "156.226.168.221",
+            "server_port": 35193,
+            "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
+            "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "04535dt.us8.h1clayd.click",
+                "server_name": "www.apple.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3072,31 +2665,23 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY",
-                    "short_id": "ba2a3dce62b99092"
+                    "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
+                    "short_id": "e8daed2d"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-103"
+            "tag": "@SiNAVM-88"
         },
         {
             "type": "vless",
-            "server": "159.195.207.238",
-            "server_port": 49313,
-            "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
-            "packet_encoding": "xudp",
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-104"
-        },
-        {
-            "type": "vless",
-            "server": "45.15.179.54",
+            "server": "179.254.94.184",
             "server_port": 443,
-            "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+            "uuid": "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60",
             "packet_encoding": "xudp",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "bdc5a0t.lt4.h1clayd.click",
+                "server_name": "www.bing.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3107,12 +2692,45 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-                    "short_id": "0b7a02ad3ef5b4e3"
+                    "public_key": "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc",
+                    "short_id": "e6052385636f0700"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-105"
+            "tag": "@SiNAVM-89"
+        },
+        {
+            "type": "vless",
+            "server": "c2a3fcg.de27.hopnode.icu",
+            "server_port": 443,
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "c2a3fcg.de27.hopnode.icu",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s",
+                    "short_id": "54a479e84023e8c0"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "7b9452553f64",
+                "idle_timeout": "15s",
+                "ping_timeout": "15s",
+                "permit_without_stream": false
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-90"
         },
         {
             "type": "vless",
@@ -3139,17 +2757,17 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-106"
+            "tag": "@SiNAVM-91"
         },
         {
             "type": "vless",
-            "server": "196.242.3.9",
-            "server_port": 443,
-            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+            "server": "35.212.159.236",
+            "server_port": 59098,
+            "uuid": "d64cd1db-0720-4139-b366-ad6803ae53e3",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "c12d96t.es7.h1clayd.click",
+                "server_name": "www.tesla.com",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3160,90 +2778,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
-                    "short_id": "81aa48dc17a132ee"
+                    "public_key": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
+                    "short_id": "c7f3a060"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-107"
-        },
-        {
-            "type": "vless",
-            "server": "196.242.3.9",
-            "server_port": 443,
-            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "c12d96t.es7.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
-                    "short_id": "81aa48dc17a132ee"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-108"
-        },
-        {
-            "type": "vless",
-            "server": "79.182.70.232",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "5d0319t.nl7.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-                    "short_id": "361d0dd59c70516f"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-109"
-        },
-        {
-            "type": "vless",
-            "server": "195.206.235.74",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "f0d7aft.nl13.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI",
-                    "short_id": "8956c57cb4c4f8d2"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-110"
+            "tag": "@SiNAVM-92"
         },
         {
             "type": "vless",
@@ -3269,17 +2809,17 @@
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-111"
+            "tag": "@SiNAVM-93"
         },
         {
             "type": "vless",
-            "server": "195.206.235.139",
+            "server": "95e489t.pl17.hopnode.icu",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "95e489t.pl17.hopnode.icu",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3290,29 +2830,51 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
+                    "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
+                    "short_id": "1463e3da6fb051f8"
+                }
+            },
+            "domain_resolver": "dns_direct",
+            "tag": "@SiNAVM-94"
+        },
+        {
+            "type": "vless",
+            "server": "62.106.70.68",
+            "server_port": 443,
+            "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "jp3.yohototo.top",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ],
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
                 }
             },
             "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da",
-                "idle_timeout": "15s",
-                "ping_timeout": "15s",
-                "permit_without_stream": false
+                "type": "ws",
+                "path": "\/tyxyws",
+                "headers": {
+                    "Host": "jp3.yohototo.top"
+                },
+                "max_early_data": 0
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-112"
+            "tag": "@SiNAVM-95"
         },
         {
             "type": "vless",
-            "server": "164.37.224.246",
+            "server": "196.196.148.227",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "6d0d3ct.se5.h1clayd.shop",
                 "insecure": false,
                 "alpn": [
                     "h3"
@@ -3323,144 +2885,12 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da",
-                "idle_timeout": "15s",
-                "ping_timeout": "15s",
-                "permit_without_stream": false
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-113"
-        },
-        {
-            "type": "vless",
-            "server": "13.141.36.121",
-            "server_port": 443,
-            "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "bdc5a0t.lt1.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-                    "short_id": "0b7a02ad3ef5b4e3"
+                    "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+                    "short_id": "5d790b096b251cd7"
                 }
             },
             "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-114"
-        },
-        {
-            "type": "vless",
-            "server": "13.141.37.243",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da",
-                "idle_timeout": "15s",
-                "ping_timeout": "15s",
-                "permit_without_stream": false
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-115"
-        },
-        {
-            "type": "vless",
-            "server": "45.86.158.235",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da",
-                "idle_timeout": "15s",
-                "ping_timeout": "15s",
-                "permit_without_stream": false
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-116"
-        },
-        {
-            "type": "vless",
-            "server": "153.56.230.6",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "0592efg.us8.h1clayd.click",
-                "insecure": false,
-                "alpn": [
-                    "h3"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk",
-                    "short_id": "bd8f712209a9c283"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "99f2107b03f8",
-                "idle_timeout": "15s",
-                "ping_timeout": "15s",
-                "permit_without_stream": false
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-117"
+            "tag": "@SiNAVM-96"
         },
         {
             "type": "direct",
