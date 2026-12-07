@@ -118,8 +118,9 @@ dns:
     - "https://8.8.4.4/dns-query"
 
 proxies:
-  - {"name":"SiNAVM | TROJAN | #1","type":"trojan","server":"v.bitfabric.cam","port":2083,"udp":false,"password":"7b3109586b86483e3cfbe7acf298df37","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"v.bitfabric.cam"}
-  - {"name":"SiNAVM | TROJAN | #2","type":"trojan","server":"77.216.138.73","port":2083,"udp":false,"password":"7b3109586b86483e3cfbe7acf298df37","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"v.bitfabric.cam"}
+  - {"name":"SiNAVM | TROJAN | #1","type":"trojan","server":"fr.pipewer.com","port":8443,"udp":false,"password":"3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"fr.pipewer.com"}
+  - {"name":"SiNAVM | TROJAN | #2","type":"trojan","server":"159.194.246.98","port":2097,"udp":false,"password":"5GLNLmNZFM","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome"}
+  - {"name":"SiNAVM | TROJAN | #3","type":"trojan","server":"77.216.138.73","port":2083,"udp":false,"password":"7b3109586b86483e3cfbe7acf298df37","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"v.bitfabric.cam"}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -128,6 +129,7 @@ proxy-groups:
       - FALLBACK
       - 'SiNAVM | TROJAN | #1'
       - 'SiNAVM | TROJAN | #2'
+      - 'SiNAVM | TROJAN | #3'
   - name: URL-TEST
     type: url-test
     url: http://cp.cloudflare.com
@@ -136,6 +138,7 @@ proxy-groups:
     proxies:
       - 'SiNAVM | TROJAN | #1'
       - 'SiNAVM | TROJAN | #2'
+      - 'SiNAVM | TROJAN | #3'
   - name: FALLBACK
     type: fallback
     url: http://cp.cloudflare.com
@@ -143,6 +146,7 @@ proxy-groups:
     proxies:
       - 'SiNAVM | TROJAN | #1'
       - 'SiNAVM | TROJAN | #2'
+      - 'SiNAVM | TROJAN | #3'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve
