@@ -87,18 +87,14 @@
             "tag": "انتخابگر دستی",
             "outbounds": [
                 "@SiNAVM",
-                "@SiNAVM-1",
-                "@SiNAVM-2",
-                "@SiNAVM-3"
+                "@SiNAVM-1"
             ]
         },
         {
             "type": "urltest",
             "tag": "@SiNAVM",
             "outbounds": [
-                "@SiNAVM-1",
-                "@SiNAVM-2",
-                "@SiNAVM-3"
+                "@SiNAVM-1"
             ],
             "url": "http:\/\/www.gstatic.com\/generate_204",
             "interval": "3m0s",
@@ -123,47 +119,6 @@
             },
             "domain_resolver": "dns_direct",
             "tag": "@SiNAVM-1"
-        },
-        {
-            "type": "trojan",
-            "server": "159.194.246.98",
-            "server_port": 2097,
-            "password": "5GLNLmNZFM",
-            "tls": {
-                "enabled": true,
-                "server_name": "159.194.246.98",
-                "insecure": true,
-                "alpn": [
-                    "h2"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "ios"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-2"
-        },
-        {
-            "type": "trojan",
-            "server": "77.216.138.73",
-            "server_port": 2083,
-            "password": "7b3109586b86483e3cfbe7acf298df37",
-            "tls": {
-                "enabled": true,
-                "server_name": "v.bitfabric.cam",
-                "insecure": false,
-                "alpn": [
-                    "h2",
-                    "http\/1.1"
-                ],
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "domain_resolver": "dns_direct",
-            "tag": "@SiNAVM-3"
         },
         {
             "type": "direct",

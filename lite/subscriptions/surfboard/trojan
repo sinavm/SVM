@@ -12,12 +12,10 @@ enhanced-mode-by-rule = true
 [Proxy]
 DIRECT = direct
 SiNAVM | TROJAN | #1 = trojan, fr.pipewer.com, 8443, password = 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV, udp-delay = true, skip-cert-verify = false, sni = fr.pipewer.com, ws = false
-SiNAVM | TROJAN | #2 = trojan, 159.194.246.98, 2097, password = 5GLNLmNZFM, udp-delay = true, skip-cert-verify = true, ws = false
-SiNAVM | TROJAN | #3 = trojan, 77.216.138.73, 2083, password = 7b3109586b86483e3cfbe7acf298df37, udp-delay = true, skip-cert-verify = false, sni = v.bitfabric.cam, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | TROJAN | #1,SiNAVM | TROJAN | #2,SiNAVM | TROJAN | #3
-URL-TEST = url-test,SiNAVM | TROJAN | #1,SiNAVM | TROJAN | #2,SiNAVM | TROJAN | #3
-FALLBACK = fallback,SiNAVM | TROJAN | #1,SiNAVM | TROJAN | #2,SiNAVM | TROJAN | #3
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | TROJAN | #1
+URL-TEST = url-test,SiNAVM | TROJAN | #1
+FALLBACK = fallback,SiNAVM | TROJAN | #1
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
