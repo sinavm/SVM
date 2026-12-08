@@ -11,22 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #1 = vmess, v53.emfast.top, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = , ws-headers = Host:"", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #2 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = , ws-headers = Host:"", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #3 = vmess, v53.emfast.top, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = /, ws-headers = Host:"pull.free.video.10010.com", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #7 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"v53.emfast.top", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #8 = vmess, v53.emfast.top, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"pull.free.video.10010.com", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #9 = vmess, v53.emfast.top, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"v53.emfast.top", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #17 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = /, ws-headers = Host:"172.232.173.175", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #20 = vmess, v53.emfast.top, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = , ws-headers = Host:"", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #25 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = false, ws-path = , ws-headers = Host:"", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #29 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #39 = vmess, 172.232.173.175, 8881, username = afb659e0-ffab-471e-b682-696f8c5b3c47, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"pull.free.video.10010.com", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #68 = vmess, vlesse.fsonwon.tech, 8080, username = 1100b632-d82f-4427-ae6b-608cbeb48d46, ws = true, tls = , vmess-aead = true, ws-path = /vmess, ws-headers = Host:"vlesse.fsonwon.tech", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #4 = vmess, 129.146.77.248, 39495, username = f836c736-87fc-4fde-aabc-00857ecdff3e, ws = true, tls = , vmess-aead = true, ws-path = /cctv13.m3u8, ws-headers = Host:"129.146.77.248", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #41 = vmess, vlesse.fsonwon.tech, 8080, username = 1100b632-d82f-4427-ae6b-608cbeb48d46, ws = true, tls = , vmess-aead = true, ws-path = /vmess, ws-headers = Host:"vlesse.fsonwon.tech", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #1,SiNAVM | VMESS | #2,SiNAVM | VMESS | #3,SiNAVM | VMESS | #7,SiNAVM | VMESS | #8,SiNAVM | VMESS | #9,SiNAVM | VMESS | #17,SiNAVM | VMESS | #20,SiNAVM | VMESS | #25,SiNAVM | VMESS | #29,SiNAVM | VMESS | #39,SiNAVM | VMESS | #68
-URL-TEST = url-test,SiNAVM | VMESS | #1,SiNAVM | VMESS | #2,SiNAVM | VMESS | #3,SiNAVM | VMESS | #7,SiNAVM | VMESS | #8,SiNAVM | VMESS | #9,SiNAVM | VMESS | #17,SiNAVM | VMESS | #20,SiNAVM | VMESS | #25,SiNAVM | VMESS | #29,SiNAVM | VMESS | #39,SiNAVM | VMESS | #68
-FALLBACK = fallback,SiNAVM | VMESS | #1,SiNAVM | VMESS | #2,SiNAVM | VMESS | #3,SiNAVM | VMESS | #7,SiNAVM | VMESS | #8,SiNAVM | VMESS | #9,SiNAVM | VMESS | #17,SiNAVM | VMESS | #20,SiNAVM | VMESS | #25,SiNAVM | VMESS | #29,SiNAVM | VMESS | #39,SiNAVM | VMESS | #68
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #4,SiNAVM | VMESS | #41
+URL-TEST = url-test,SiNAVM | VMESS | #4,SiNAVM | VMESS | #41
+FALLBACK = fallback,SiNAVM | VMESS | #4,SiNAVM | VMESS | #41
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
