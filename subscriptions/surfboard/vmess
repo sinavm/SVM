@@ -11,12 +11,13 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #40 = vmess, 129.146.77.248, 39495, username = f836c736-87fc-4fde-aabc-00857ecdff3e, ws = true, tls = , vmess-aead = true, ws-path = /cctv13.m3u8, ws-headers = Host:"129.146.77.248", skip-cert-verify = true, tfo = false
-SiNAVM | VMESS | #63 = vmess, vlesse.fsonwon.tech, 8080, username = 1100b632-d82f-4427-ae6b-608cbeb48d46, ws = true, tls = , vmess-aead = true, ws-path = /vmess, ws-headers = Host:"vlesse.fsonwon.tech", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #49 = vmess, 104.26.0.1, 8443, username = 60441548-b68e-43b2-8191-e3b884be4b3c, ws = true, tls = 1, vmess-aead = true, ws-path = /lMnsZUN4/, ws-headers = Host:"v2ray1.dozapp.xyz", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #56 = vmess, 3h-kazakhstan1.09vpn.com, 80, username = 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #57 = vmess, 3h-kazakhstan1.09vpn.com, 80, username = 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #40,SiNAVM | VMESS | #63
-URL-TEST = url-test,SiNAVM | VMESS | #40,SiNAVM | VMESS | #63
-FALLBACK = fallback,SiNAVM | VMESS | #40,SiNAVM | VMESS | #63
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #49,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
+URL-TEST = url-test,SiNAVM | VMESS | #49,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
+FALLBACK = fallback,SiNAVM | VMESS | #49,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
