@@ -11,11 +11,10 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | TROJAN | #1 = trojan, 151.115.101.137, 443, password = B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg, udp-delay = true, skip-cert-verify = false, sni = static.24ip.me, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | TROJAN | #1
-URL-TEST = url-test,SiNAVM | TROJAN | #1
-FALLBACK = fallback,SiNAVM | TROJAN | #1
+MANUAL = select,URL-TEST,FALLBACK
+URL-TEST = url-test
+FALLBACK = fallback
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL

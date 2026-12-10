@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #29 = vmess, 104.26.0.1, 8443, username = 60441548-b68e-43b2-8191-e3b884be4b3c, ws = true, tls = 1, vmess-aead = true, ws-path = /lMnsZUN4/, ws-headers = Host:"v2ray1.dozapp.xyz", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #1 = vmess, 154.9.249.77, 20244, username = b085d8e6-42c1-4d24-9d88-f55ec5b68842, ws = true, tls = , vmess-aead = false, ws-path = /b085d8e6, ws-headers = Host:"154.9.249.77", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #29
-URL-TEST = url-test,SiNAVM | VMESS | #29
-FALLBACK = fallback,SiNAVM | VMESS | #29
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #1
+URL-TEST = url-test,SiNAVM | VMESS | #1
+FALLBACK = fallback,SiNAVM | VMESS | #1
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
