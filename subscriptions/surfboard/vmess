@@ -11,11 +11,20 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-SiNAVM | VMESS | #6 = vmess, 154.9.249.77, 20244, username = b085d8e6-42c1-4d24-9d88-f55ec5b68842, ws = true, tls = , vmess-aead = false, ws-path = /b085d8e6, ws-headers = Host:"154.9.249.77", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #44 = vmess, 172.64.145.93, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #46 = vmess, www.shopify.com, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #47 = vmess, 104.25.0.1, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #48 = vmess, 199.181.197.1, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #49 = vmess, 172.67.137.158, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /guanwang.awsno.com/hls/cctv5phd.m3u8, ws-headers = Host:"nomino.11hi8itbaf.workers.dev", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #50 = vmess, 172.67.190.164, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #54 = vmess, 3h-kazakhstan1.09vpn.com, 80, username = 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #55 = vmess, 172.64.147.239, 8443, username = 60441548-b68e-43b2-8191-e3b884be4b3c, ws = true, tls = 1, vmess-aead = true, ws-path = /lMnsZUN4/, ws-headers = Host:"v2ray1.dozapp.xyz", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #56 = vmess, 104.16.6.70, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /hls/cctv5phd.m3u8, ws-headers = Host:"guanwang.awsno.com", skip-cert-verify = true, tfo = false
+SiNAVM | VMESS | #57 = vmess, nomino.11hi8itbaf.workers.dev, 443, username = 6a89a215-22bf-4bd7-9642-b95b2e09583a, ws = true, tls = 1, vmess-aead = false, ws-path = /guanwang.awsno.com/hls/cctv5phd.m3u8, ws-headers = Host:"nomino.11hi8itbaf.workers.dev", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #6
-URL-TEST = url-test,SiNAVM | VMESS | #6
-FALLBACK = fallback,SiNAVM | VMESS | #6
+MANUAL = select,URL-TEST,FALLBACK,SiNAVM | VMESS | #44,SiNAVM | VMESS | #46,SiNAVM | VMESS | #47,SiNAVM | VMESS | #48,SiNAVM | VMESS | #49,SiNAVM | VMESS | #50,SiNAVM | VMESS | #54,SiNAVM | VMESS | #55,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
+URL-TEST = url-test,SiNAVM | VMESS | #44,SiNAVM | VMESS | #46,SiNAVM | VMESS | #47,SiNAVM | VMESS | #48,SiNAVM | VMESS | #49,SiNAVM | VMESS | #50,SiNAVM | VMESS | #54,SiNAVM | VMESS | #55,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
+FALLBACK = fallback,SiNAVM | VMESS | #44,SiNAVM | VMESS | #46,SiNAVM | VMESS | #47,SiNAVM | VMESS | #48,SiNAVM | VMESS | #49,SiNAVM | VMESS | #50,SiNAVM | VMESS | #54,SiNAVM | VMESS | #55,SiNAVM | VMESS | #56,SiNAVM | VMESS | #57
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
